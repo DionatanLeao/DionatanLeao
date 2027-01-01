@@ -5,7 +5,7 @@ Professional with experience in developing backend applications and distributed 
 <p align="justify">Technical Stack:  
 <br>- Languages: Java and Kotlin;
 <br>- Frameworks: Spring Boot (API and microservices development);
-<br>- Software Architecture: Layered, Hexagonal, and Clean Arch, applied to the development of REST APIs using Java, Kotlin, and Spring Boot.
+<br>- Software Architecture: Layered, Hexagonal, and Clean Arch, applied to the development of REST APIs;
 <br>- Automated Testing: JUnit, Mockito, and MockK;
 <br>- Messaging and Streaming: Apache Kafka, RabbitMQ, and ActiveMQ;
 <br>- Cloud Computing: AWS and Microsoft Azure;
